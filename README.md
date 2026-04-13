@@ -2,7 +2,7 @@
 ### A CalWORKs-Informed Decision Tool for Implementing H.R. 1 Work Requirements in San Francisco
 
 **Prepared for:** San Francisco Mayor's Office of Innovation (MOI)  
-**In partnership with:** UC Berkeley Public Policy Data Lab  
+**In partnership with:** UC Berkeley Public Interest Clinic Team  
 **Policy context:** H.R. 1 — CalFresh & Medi-Cal Work Requirements
 
 ---
@@ -164,7 +164,7 @@ This dashboard is a living tool intended to evolve as implementation data become
 City Hall, Room 311, San Francisco, CA 94102  
 [innovation.sfgov.org](https://innovation.sfgov.org)
 
-**UC Berkeley Public Policy Data Lab**  
+**UC Berkeley Public Interest Clinic Team  **  
 Goldman School of Public Policy  
 [gspp.berkeley.edu](https://gspp.berkeley.edu)
 
